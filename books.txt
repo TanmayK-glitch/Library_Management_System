@@ -1,0 +1,8 @@
+101|The C Programming Language|Brian Kernighan|Programming|5|5
+102|Data Structures and Algorithms|Seymour Lipschutz|Computer Science|3|3
+103|The Alchemist|Paulo Coelho|Fiction|10|10
+104|To Kill a Mockingbird|Harper Lee|Classic|7|7
+105|1984|George Orwell|Science Fiction|4|4
+106|The Great Gatsby|F. Scott Fitzgerald|Classic|6|6
+107|Harry Potter and the Sorcerer's Stone|J.K. Rowling|Fantasy|8|8
+108|The Hobbit|J.R.R. Tolkien|Fantasy|5|5
